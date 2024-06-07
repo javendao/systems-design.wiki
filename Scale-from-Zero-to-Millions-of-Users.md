@@ -1,5 +1,3 @@
 # Single Server Setup
 
-- Web Server, simple API.
-- DNS configuration
-- Simple Web Landing
+A Single Server Setup can be accomplished using an AWS EC2 Instance to host a Web Server and Route 53 for the DNS.
