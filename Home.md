@@ -8,4 +8,4 @@
 System Design Interview - an insider's guide by Alex Xu. Second Edition.
 
 # Projects
-1. Scale from Zero to Millions of Users
+1. [Scale from Zero to Millions of Users](https://github.com/javendao/systems-design/wiki/Scale-from-Zero-to-Millions-of-Users)
