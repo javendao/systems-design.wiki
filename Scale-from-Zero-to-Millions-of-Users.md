@@ -8,7 +8,26 @@ An AWS account is needed to use the services provided by AWS. AWS offers a free-
 - An email account.
 - A credit card (AWS will charge $1 to verify the account is valid.
 - A phone number.
+- An Address
 
 ## Create an AWS Account
+- Go to https://aws.amazon.com and Sign up.
+- It will ask you for your email, address, credit card, and phone number.
+- Choose Basic Support.
+
+## AWS Cloud
+### AWS Regions
+- AWS has Regions around the world.
+- A region is a cluster of data centers.
+- Most AWS services are region-scoped.
+- Choose a region based on compliance, proximity, available services, and pricing.
+### Availability Zones
+- A Region has 2 or more availability zones.
+- Each availability zone has a redundant data center configuration.
+### AWS Edge Locations
+The Edge locations are CDNs that deliver content to users at low latency.
+
+
+
 
 
