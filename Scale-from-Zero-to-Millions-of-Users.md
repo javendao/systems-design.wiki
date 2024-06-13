@@ -26,7 +26,37 @@ An AWS account is needed to use the services provided by AWS. AWS offers a free-
 - Each availability zone has a redundant data center configuration.
 ### AWS Edge Locations
 The Edge locations are CDNs that deliver content to users at low latency.
-
+### Identity and Access Management (IAM)
+- Global service
+- Root account created by default, it should not be used or shared.
+- Users can be grouped.
+-- Users can belong to more than one group
+-- Groups cannot contain other groups
+-- Users don't have to belong to a group
+-- Users or groups can be assigned policies with permissions to the resources and services
+- IAM Policies
+-- Apply the least privilege principle: don't give more permissions than a user needs.
+-- Inline policies for individual users
+-- Police Inheritance
+-- IAM policies structure:
+--- version: always include "2012-10-17"
+--- id: identifier (optional)
+--- statement: required:
+---- sid: identifier for the statement (optional)
+---- Effect: (Allow, Deny)
+---- Principal: Account/user/role to which this policy applies
+---- Action: list of actions that have the effect defined above
+---- Resource: list of resources to which the actions apply
+---- Condition: conditions for when this policy is in effect (optional)
+- IAM Password Policy
+-- Strong password: set a minimum length, require character types, allow users to change their passwords, password expiration, prevent password re-use.
+- Multi-Factor Authentication - MFA
+-- MFA: password you know + security device you own
+-- MFA Options:
+--- Virtual MFA device
+--- Universal 2nd Factor: U2F key (YubiKey)
+--- Hardware Key FOb
+--- AWS GovCloud Surepass
 
 
 
